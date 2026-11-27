@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Pacey pebble mark, upright river stone with eyes in the upper half">
+  <title>Pacey pebble mark 1: stone</title>
+  <g transform="rotate(7 256 256)">
+    <path d="M250 62C366 62 434 160 430 276C426 382 352 450 248 450C146 450 80 384 80 282C80 164 146 62 250 62Z" fill="#10223D"/>
+    <ellipse cx="216" cy="222" rx="29" ry="54" fill="#FF9F1C"/>
+    <ellipse cx="316" cy="222" rx="29" ry="54" fill="#FF9F1C"/>
+  </g>
+</svg>

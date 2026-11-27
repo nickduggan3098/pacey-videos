@@ -1,0 +1,2311 @@
+{
+  "_about": "Every color the Pacey app draws today, read from the code on branch brand-kit (base app/ui15). Light and dark values are given side by side. \"source\" is file:line. The screens render the Original palettes (theme/colors.ts light and dark): page #F4F8FF in light and #0B1729 in dark, checked by sampling the fresh screenshots in screens/. The clean palettes exist in code (look family \"clean\") but no current screenshot shows them.",
+  "brand_core": [
+    {
+      "name": "Pacey orange",
+      "hex": "#FF9F1C",
+      "use": "the lead color: main buttons (Done, Continue, Hold to talk), the Now ring, the current block outline on Day, the Talk tab button in dark mode, Pip body (mid tone), app primaryColor",
+      "source": "app/src/theme/colors.ts:54"
+    },
+    {
+      "name": "Pacey navy",
+      "hex": "#10223D",
+      "use": "text in light mode, label on orange buttons, Pip eyes and smile, the Talk tab button in light mode, badge circle behind Pip",
+      "source": "app/src/theme/colors.ts:53"
+    },
+    {
+      "name": "Page light",
+      "hex": "#F4F8FF",
+      "use": "page background, light mode; also web theme color and app.json backgroundColor",
+      "source": "app/src/theme/colors.ts:85"
+    },
+    {
+      "name": "Page dark",
+      "hex": "#0B1729",
+      "use": "page background, dark mode; dark splash and dark app icon background",
+      "source": "app/src/theme/colors.ts:124"
+    },
+    {
+      "name": "Cream",
+      "hex": "#FFF1DC",
+      "use": "light app icon background, light splash background, Android adaptive icon background; `warm` tint in light",
+      "source": "design/brand/icon-c/build_icon_c.py:10"
+    },
+    {
+      "name": "White",
+      "hex": "#FFFFFF",
+      "use": "cards in light mode (as rgba white), text in dark mode",
+      "source": "app/src/theme/colors.ts:56"
+    }
+  ],
+  "theme_palettes": {
+    "light": {
+      "bg": "#F4F8FF",
+      "ink": "#10223D",
+      "muted": "#5A6578",
+      "card": "rgba(255,255,255,.72)",
+      "cardb": "rgba(255,255,255,.95)",
+      "line": "rgba(16,34,61,.08)",
+      "navy": "#10223D",
+      "focus": "#10223D",
+      "orange": "#FF9F1C",
+      "orangeInk": "#A84D08",
+      "blue": "#9AB8E6",
+      "green": "#1F7A4D",
+      "chip": "#EAF3FF",
+      "warm": "#FFF1DC",
+      "shadow": true,
+      "tabsBg": "rgba(255,255,255,.38)",
+      "tabsBorder": "rgba(255,255,255,.7)",
+      "tabsShadow": "rgba(16,34,61,.10)",
+      "tabsInset": "rgba(255,255,255,.8)",
+      "tabOnBg": "rgba(255,255,255,.65)",
+      "tabOnInset": "rgba(255,255,255,.9)",
+      "kTask": "#10223D",
+      "kClass": "#C9DAF2",
+      "kClassInk": "#10223D",
+      "kG": "#E3EDFD",
+      "kGInk": "#10223D",
+      "toggleOff": "#6B7A90",
+      "ghostBorder": "rgba(100,115,140,.8)",
+      "bubblePc": "#E9E9EB",
+      "bubblePcInk": "#000000",
+      "prow": "rgba(255,255,255,.75)",
+      "faceBg": "#10223D",
+      "faceEye": "#FF9F1C",
+      "statusBar": "#F4F8FF"
+    },
+    "dark": {
+      "bg": "#0B1729",
+      "ink": "#FFFFFF",
+      "muted": "#A9B4C6",
+      "card": "rgba(255,255,255,.07)",
+      "cardb": "rgba(255,255,255,.12)",
+      "line": "rgba(255,255,255,.09)",
+      "navy": "#10223D",
+      "focus": "#16294A",
+      "orange": "#FF9F1C",
+      "orangeInk": "#FF9F1C",
+      "blue": "#9AB8E6",
+      "green": "#4ADE80",
+      "chip": "#16294A",
+      "warm": "#2A2416",
+      "shadow": false,
+      "tabsBg": "rgba(22,41,74,.38)",
+      "tabsBorder": "rgba(255,255,255,.12)",
+      "tabsShadow": "rgba(0,0,0,.3)",
+      "tabsInset": "rgba(255,255,255,.08)",
+      "tabOnBg": "rgba(255,255,255,.12)",
+      "tabOnInset": "rgba(255,255,255,.15)",
+      "kTask": "#24406B",
+      "kClass": "#2B3E5E",
+      "kClassInk": "#DCE6F4",
+      "kG": "#1C3150",
+      "kGInk": "#DCE6F4",
+      "toggleOff": "#6B7A90",
+      "ghostBorder": "fixed.ghostBorder",
+      "bubblePc": "#26252A",
+      "bubblePcInk": "#FFFFFF",
+      "prow": "rgba(255,255,255,.08)",
+      "faceBg": "#FF9F1C",
+      "faceEye": "#10223D",
+      "statusBar": "#0B1729"
+    },
+    "fixed_both_modes": {
+      "navy": "#10223D",
+      "orange": "#FF9F1C",
+      "orangeSoft": "#FFD27A",
+      "white": "#FFFFFF",
+      "black": "#000000",
+      "dot": {
+        "value": "#2BB673",
+        "note": "`.dot`"
+      },
+      "toggleOff": "#C9D3E0",
+      "toggleOn": "#1F8A55",
+      "red": {
+        "value": "#D93025",
+        "note": "delete"
+      },
+      "nowLine": {
+        "value": "#C2410C",
+        "note": "day now line, wave PEAK/LOW labels"
+      },
+      "imBlue": {
+        "value": "#0A84FF",
+        "note": "iMessage blue (my bubbles, save, quick replies)"
+      },
+      "imGray": "#E9E9EB",
+      "srcG": {
+        "value": "#4285F4",
+        "note": "Google Calendar"
+      },
+      "srcC": {
+        "value": "#E5432D",
+        "note": "Canvas"
+      },
+      "srcP": {
+        "value": "#10223D",
+        "note": "Pacey"
+      },
+      "lowBlue": {
+        "value": "#9AB8E6",
+        "note": "`Low` phase dot"
+      },
+      "steady": {
+        "value": "#C6CFDD",
+        "note": "`Steady` phase dot, secondary text on navy"
+      },
+      "lockBg": {
+        "value": "#1B2F52",
+        "note": "lock screen preview"
+      },
+      "listenBg": {
+        "value": "#0B1729",
+        "note": "full screen listen"
+      },
+      "outer": {
+        "value": "#DCE6F4",
+        "note": "page background around the phone"
+      },
+      "scrim": "rgba(11,23,41,.45)",
+      "coachScrim": "rgba(11,23,41,.58)",
+      "restBorder": "#9AA6B8",
+      "kDone": "rgba(127,140,160,.18)",
+      "ghostBorder": "rgba(127,140,160,.45)",
+      "track": {
+        "value": "rgba(127,140,160,.22)",
+        "note": "ring track"
+      },
+      "grab": "rgba(127,140,160,.5)",
+      "dotsOff": "rgba(127,140,160,.35)"
+    },
+    "cleanLight_not_on_screen_today": {
+      "_extends": "light",
+      "bg": "#F2F2F7",
+      "ink": "#111114",
+      "muted": "#5F5F68",
+      "card": "rgba(255,255,255,.92)",
+      "cardb": "#FFFFFF",
+      "line": "rgba(0,0,0,.08)",
+      "chip": "#E6E6EC",
+      "tabsBg": "rgba(255,255,255,.55)",
+      "tabsBorder": "rgba(255,255,255,.8)",
+      "tabsShadow": "rgba(0,0,0,.10)",
+      "tabsInset": "rgba(255,255,255,.85)",
+      "tabOnBg": "rgba(255,255,255,.9)",
+      "tabOnInset": "#FFFFFF",
+      "kClass": "#DDE2EC",
+      "kG": "#E8EBF2",
+      "toggleOff": "#7C7C80",
+      "ghostBorder": "rgba(60,60,67,.55)",
+      "prow": "rgba(255,255,255,.9)",
+      "statusBar": "#F2F2F7"
+    },
+    "cleanDark_not_on_screen_today": {
+      "_extends": "dark",
+      "bg": "#000000",
+      "ink": "#FFFFFF",
+      "muted": "#A1A1AA",
+      "card": "#1C1C1E",
+      "cardb": "#2C2C2E",
+      "line": "rgba(255,255,255,.10)",
+      "chip": "#2C2C2E",
+      "tabsBg": "rgba(28,28,30,.55)",
+      "tabsBorder": "rgba(255,255,255,.12)",
+      "tabsShadow": "rgba(0,0,0,.5)",
+      "tabsInset": "rgba(255,255,255,.08)",
+      "tabOnBg": "rgba(255,255,255,.14)",
+      "tabOnInset": "rgba(255,255,255,.16)",
+      "kTask": "#3A3A40",
+      "kClass": "#2C2C33",
+      "kClassInk": "#E5E5EA",
+      "kG": "#232328",
+      "kGInk": "#E5E5EA",
+      "prow": "rgba(255,255,255,.10)",
+      "statusBar": "#000000"
+    },
+    "_source": "app/src/theme/colors.ts"
+  },
+  "screen_colors_language_E": [
+    {
+      "name": "Card surface",
+      "hex": "rgba(255,255,255,.86)",
+      "use": "Now summary card, light",
+      "source": "app/src/screens/now/e/NowSummary.tsx:29",
+      "dark": "rgba(22,41,74,0.7)"
+    },
+    {
+      "name": "Morning card surface",
+      "hex": "rgba(255,255,255,0.78)",
+      "use": "Good morning card, light",
+      "source": "app/src/morning/MorningCard.tsx:80",
+      "dark": "rgba(22,41,74,0.7)"
+    },
+    {
+      "name": "Soft blue tile",
+      "hex": "#EAF3FF",
+      "use": "icon tiles, round check button, Ask Pip pill, Talk starter rows, keyboard button (light)",
+      "source": "app/src/r14/NowParts.tsx:21",
+      "dark": "#1E3560"
+    },
+    {
+      "name": "Morning Pip circle",
+      "hex": "#FFFFFF",
+      "use": "circle behind the waking Pip on the Good morning card (light)",
+      "source": "app/src/morning/MorningCard.tsx:86",
+      "dark": "#1E3560"
+    },
+    {
+      "name": "Pip badge circle",
+      "hex": "#10223D",
+      "use": "Pip's face in a 44 px navy circle (Plan tomorrow header, Now header R13), same in both modes",
+      "source": "app/src/screens/now/cards/GreetingHeader.tsx:28"
+    },
+    {
+      "name": "Peach chip",
+      "hex": "rgba(255,159,28,0.16)",
+      "use": "Needs focus pill, Due Thu chips (light)",
+      "source": "app/src/r14/NowParts.tsx:19",
+      "dark": "rgba(255,159,28,0.2)"
+    },
+    {
+      "name": "Peach chip text",
+      "hex": "#8A5200",
+      "use": "text on the peach chip (light)",
+      "source": "app/src/r14/NowParts.tsx:20",
+      "dark": "#FFC46B"
+    },
+    {
+      "name": "Muted text (E screens)",
+      "hex": "#4A5568",
+      "use": "secondary text on Now and Day E screens (light)",
+      "source": "app/src/r14/NowParts.tsx:18",
+      "dark": "#A9B4C6"
+    },
+    {
+      "name": "Orange text",
+      "hex": "#A84D08",
+      "use": "small orange text on light pages: Open link, 6.5h under the week day (light); orange in dark",
+      "source": "app/src/screens/week/e/WeekE.tsx:14",
+      "dark": "#FF9F1C"
+    },
+    {
+      "name": "Label on orange",
+      "hex": "#0F213C",
+      "use": "icon and label on orange buttons in E screens",
+      "source": "app/src/screens/talk/e/TalkE.tsx:118"
+    },
+    {
+      "name": "Day block mark: class",
+      "hex": "#3D6FD6",
+      "use": "left edge of a class / calendar block on Day (light)",
+      "source": "app/src/screens/day/e/RowE.tsx:23",
+      "dark": "#7AA2FF"
+    },
+    {
+      "name": "Day block mark: main thing",
+      "hex": "#FF9F1C",
+      "use": "left edge of the keystone task on Day",
+      "source": "app/src/screens/day/e/RowE.tsx:24"
+    },
+    {
+      "name": "Day block mark: rest",
+      "hex": "#1F9E68",
+      "use": "left edge of a rest block (Walk) on Day (light)",
+      "source": "app/src/screens/day/e/RowE.tsx:27",
+      "dark": "#45D39A"
+    },
+    {
+      "name": "Day block mark: other task",
+      "hex": "rgba(16,34,61,0.20)",
+      "use": "left edge of an ordinary task on Day (light)",
+      "source": "app/src/screens/day/e/RowE.tsx:29",
+      "dark": "rgba(255,255,255,0.26)"
+    },
+    {
+      "name": "Now ring face",
+      "hex": "#FFFFFF",
+      "use": "inside of the Now dial (light)",
+      "source": "app/src/r14/NowParts.tsx:51",
+      "dark": "#13233F"
+    },
+    {
+      "name": "Now ring track",
+      "hex": "rgba(16,34,61,.07)",
+      "use": "unfilled ring (light)",
+      "source": "app/src/r14/NowParts.tsx:57",
+      "dark": "rgba(255,255,255,.09)"
+    },
+    {
+      "name": "Now ring ticks",
+      "hex": "rgba(16,34,61,.18)",
+      "use": "twelve ticks inside the dial (light)",
+      "source": "app/src/r14/NowParts.tsx:55",
+      "dark": "rgba(255,255,255,.22)"
+    },
+    {
+      "name": "Week bar track",
+      "hex": "#E2EAF6",
+      "use": "Light week bar track (light)",
+      "source": "app/src/screens/week/e/WeekE.tsx:108",
+      "dark": "rgba(255,255,255,0.12)"
+    },
+    {
+      "name": "Day rail",
+      "hex": "#D5DFEE",
+      "use": "timeline rail on Day (light)",
+      "source": "app/src/r14/DayParts.tsx:18",
+      "dark": "rgba(255,255,255,.16)"
+    },
+    {
+      "name": "Tab bar glass",
+      "hex": "rgba(255,255,255,.72)",
+      "use": "floating 5-tab bar (light)",
+      "source": "app/src/ui/TabBar.tsx:141",
+      "dark": "rgba(22,41,74,.78)"
+    },
+    {
+      "name": "Tab icon off",
+      "hex": "#8592A6",
+      "use": "inactive tab icons (light)",
+      "source": "app/src/ui/TabBar.tsx:94",
+      "dark": "#A9B4C6"
+    },
+    {
+      "name": "Talk tab button",
+      "hex": "#10223D",
+      "use": "the round 60 px Talk (mic) button in the tab bar: navy in light, orange in dark",
+      "source": "app/src/ui/TabBar.tsx:168",
+      "dark": "#FF9F1C"
+    },
+    {
+      "name": "Done green",
+      "hex": "#1F7A4D",
+      "use": "check marks and Done labels (light)",
+      "source": "app/src/screens/talk/e/TalkE.tsx:169",
+      "dark": "#5BE39A"
+    },
+    {
+      "name": "Hold ring",
+      "hex": "#FF9F1C",
+      "use": "the three sound rings around the listening Pip on Talk (opacity .55 / .4 / .28)",
+      "source": "app/src/screens/talk/e/ListenPip.tsx:36"
+    }
+  ],
+  "sources_and_integrations": [
+    {
+      "name": "Calendar blue",
+      "hex": "#4285F4",
+      "use": "Google Calendar source color (fixed.srcG)",
+      "source": "app/src/theme/colors.ts:66"
+    },
+    {
+      "name": "Canvas red",
+      "hex": "#E5432D",
+      "use": "Canvas source color (fixed.srcC), the Canvas dot on the Why sheet",
+      "source": "app/src/theme/colors.ts:67"
+    },
+    {
+      "name": "Pacey source",
+      "hex": "#10223D",
+      "use": "Pacey-made tasks (fixed.srcP)",
+      "source": "app/src/theme/colors.ts:68"
+    },
+    {
+      "name": "iMessage blue",
+      "hex": "#0A84FF",
+      "use": "my chat bubbles, quick replies (older Talk)",
+      "source": "app/src/theme/colors.ts:64"
+    },
+    {
+      "name": "Delete red",
+      "hex": "#D93025",
+      "use": "Delete account",
+      "source": "app/src/theme/colors.ts:62"
+    }
+  ],
+  "energy_curve": {
+    "_note": "The energy wave lives on the rc9 Now screen (src/screens/now/Wave.tsx), which shows only with EXPO_PUBLIC_R13_UI=0. The current Now screen has no wave. The Day suggestion \"Move Stats set 6? Peak, 12:15 PM\" and the Place sheet \"Low energy\" chip are the energy cues on screen today.",
+    "line": {
+      "name": "Energy line",
+      "hex": "#FF9F1C",
+      "use": "the energy curve stroke, 2.5 px round",
+      "source": "app/src/screens/now/Wave.tsx:158"
+    },
+    "fill": {
+      "name": "Energy fill",
+      "hex": "rgba(255,159,28,.22)",
+      "use": "area under the curve",
+      "source": "app/src/screens/now/Wave.tsx:157"
+    },
+    "baseline": {
+      "name": "Typical day line",
+      "hex": "rgba(127,140,160,.55)",
+      "use": "dashed 3 4 comparison line",
+      "source": "app/src/screens/now/Wave.tsx:155"
+    },
+    "label": {
+      "name": "PEAK / LOW labels",
+      "hex": "#C2410C",
+      "use": "labels on the wave and the Day now line",
+      "source": "app/src/screens/now/Wave.tsx:40"
+    }
+  },
+  "pip": {
+    "body_palettes": {
+      "orange": {
+        "label": "Orange",
+        "hi": "#FFB547",
+        "mid": "#FF9F1C",
+        "lo": "#F28A0F",
+        "arm": "#F59410",
+        "shine": "#FFC46B",
+        "swatch": "#FF9F1C"
+      },
+      "sky": {
+        "label": "Sky",
+        "hi": "#8FD0FF",
+        "mid": "#4FB0F5",
+        "lo": "#2F93DC",
+        "arm": "#3D9FE8",
+        "shine": "#C2E6FF",
+        "swatch": "#4FB0F5"
+      },
+      "mint": {
+        "label": "Mint",
+        "hi": "#8EE6B4",
+        "mid": "#46CE86",
+        "lo": "#2FB270",
+        "arm": "#3CC17C",
+        "shine": "#C4F5DA",
+        "swatch": "#46CE86"
+      },
+      "rose": {
+        "label": "Rose",
+        "hi": "#FFA6BE",
+        "mid": "#FF7A9E",
+        "lo": "#EB5C85",
+        "arm": "#F56A92",
+        "shine": "#FFD0DD",
+        "swatch": "#FF7A9E"
+      },
+      "violet": {
+        "label": "Violet",
+        "hi": "#C6A8FF",
+        "mid": "#A47CF5",
+        "lo": "#865FDC",
+        "arm": "#9569EA",
+        "shine": "#E0D0FF",
+        "swatch": "#A47CF5"
+      },
+      "sun": {
+        "label": "Sun",
+        "hi": "#FFE57A",
+        "mid": "#FFD23F",
+        "lo": "#F0B71D",
+        "arm": "#F7C42B",
+        "shine": "#FFF1B0",
+        "swatch": "#FFD23F"
+      }
+    },
+    "_body_note": "Default and brand body is orange. Gradient is a radial gradient cx 32% cy 26% r 85%: hi at 0, mid at 0.55, lo at 1. Arms use `arm`, the shine stroke uses `shine` at opacity 0.55. Eyes stay navy on every color.",
+    "_body_source": "app/src/personalize/pip.ts",
+    "face": {
+      "eyes_and_smile": {
+        "name": "Pip navy",
+        "hex": "#10223D",
+        "use": "eye ovals, smile, closed-eye arcs",
+        "source": "app/src/ui/Pip.tsx:229"
+      },
+      "highlight": {
+        "name": "Pip cream",
+        "hex": "#FFE9C7",
+        "use": "eye highlights, checklist and note paper, hug heart, default color of background marks",
+        "source": "app/src/ui/Pip.tsx:230"
+      },
+      "blush": {
+        "name": "Pip blush",
+        "hex": "#FF6B35",
+        "use": "cheeks at opacity 0.28, nudge ping ring, one confetti piece",
+        "source": "app/src/ui/Pip.tsx:232"
+      },
+      "blue": {
+        "name": "Pip blue",
+        "hex": "#8FB3FF",
+        "use": "listening rings, idle light, one confetti piece",
+        "source": "app/src/ui/Pip.tsx:231"
+      },
+      "tan": {
+        "name": "Pip tan",
+        "hex": "#D9A864",
+        "use": "clipboard clip and note lines, the waking sun",
+        "source": "app/src/ui/Pip.tsx:233"
+      },
+      "shadow": {
+        "name": "Pip ground shadow",
+        "hex": "#000000",
+        "use": "radial gradient, opacity 0.28 at the centre to 0 at the edge, ellipse 124 x 18 under Pip",
+        "source": "app/src/ui/Pip.tsx:457"
+      }
+    },
+    "state_lights": {
+      "idle": "#8FB3FF",
+      "working": "#FFC53D",
+      "asking": "#FF8A3D",
+      "cheer": "#34C759",
+      "celebrate": "#34C759",
+      "sleepy": "#5B6B85",
+      "wake": "#8FB3FF",
+      "focused": "#FFC53D",
+      "nudge": "#FF8A3D",
+      "listening": "#8FB3FF",
+      "thinking": "#8FB3FF",
+      "quiet": "#8FB3FF",
+      "blink": "#8FB3FF"
+    },
+    "_state_lights_note": "LIGHTS in Pip.tsx: color of the listening rings and the thinking orbit dot (and of the optional pebble light, off by default). #8FB3FF is the constant B.",
+    "marks_on_page": {
+      "light_mode": "#10223D (theme ink, passed as mark=c.ink)",
+      "dark_mode": "#FFFFFF (theme ink) or #FFE9C7 (component default)",
+      "now_ring_pip": "dark ? '#FFE9C7' : '#E8860C' (app/src/screens/now/Ring.tsx:95)"
+    }
+  },
+  "icons_and_splash": {
+    "app_icon_light": {
+      "background": "#FFF1DC",
+      "file": "logos/app-icon/app-icon-1024.png",
+      "source": "design/brand/icon-c/build_icon_c.py"
+    },
+    "app_icon_dark": {
+      "background": "#0B1729",
+      "file": "logos/app-icon/app-icon-dark-1024.png"
+    },
+    "app_icon_tinted": {
+      "body": "#E8E8E8",
+      "eyes_smile": "#1C1C1C",
+      "file": "logos/app-icon/app-icon-tinted-1024.png"
+    },
+    "splash": {
+      "light_background": "#FFF1DC",
+      "dark_background": "#0B1729",
+      "image_width_pt": 156,
+      "source": "app/app.json:192"
+    },
+    "notification_tint": {
+      "hex": "#FF9F1C",
+      "source": "app/app.json:248"
+    },
+    "web_theme_color": {
+      "hex": "#F4F8FF",
+      "source": "app/app.json:181"
+    }
+  },
+  "appendix_every_hex_in_app_src": [
+    {
+      "hex": "#FFFFFF",
+      "count": 95,
+      "files": [
+        "app/src/agents/ui/ConfirmSheet.tsx",
+        "app/src/components/review-r13/ReviewSheet.tsx",
+        "app/src/components/review-r13/SentView.tsx",
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/components/review-r13/shared.ts",
+        "app/src/morning/MorningCard.tsx",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/capture/CaptureScreen.tsx",
+        "app/src/screens/connections/ConnectionsHub.tsx",
+        "app/src/screens/day/PlacementCard.tsx",
+        "..."
+      ]
+    },
+    {
+      "hex": "#10223D",
+      "count": 84,
+      "files": [
+        "app/src/agents/ui/ConfirmSheet.tsx",
+        "app/src/agents/ui/Drop.tsx",
+        "app/src/agents/ui/LinkCard.tsx",
+        "app/src/coach/CoachOverlay.tsx",
+        "app/src/components/review-r13/e/ReviewViewsE.tsx",
+        "app/src/integrations/paste/PasteIntake.tsx",
+        "app/src/integrations/slack/SlackNeeds.tsx",
+        "app/src/morning/MorningCard.tsx",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/connections/ConnectionsHub.tsx",
+        "..."
+      ]
+    },
+    {
+      "hex": "#FF9F1C",
+      "count": 27,
+      "files": [
+        "app/src/agents/view.ts",
+        "app/src/personalize/pip.ts",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/schedule/types.ts",
+        "app/src/screens/now/Wave.tsx",
+        "app/src/screens/onboarding/intro/Intro.tsx",
+        "app/src/screens/onboarding/steps/Step05.tsx",
+        "app/src/screens/onboarding/steps/Step20.tsx",
+        "app/src/screens/talk/HoldStage.tsx",
+        "app/src/screens/talk/ImHead.tsx",
+        "app/src/screens/you/YouRing.tsx",
+        "..."
+      ]
+    },
+    {
+      "hex": "#0F213C",
+      "count": 17,
+      "files": [
+        "app/src/components/review-r13/ReviewSheet.tsx",
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/r14/NowParts.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/onboarding/e/kit.tsx",
+        "app/src/screens/onboarding/e/steps.tsx",
+        "app/src/screens/talk/e/TalkE.tsx",
+        "app/src/screens/week/e/BalanceSheetE.tsx",
+        "app/src/screens/week/e/WeekE.tsx"
+      ]
+    },
+    {
+      "hex": "#EAF3FF",
+      "count": 14,
+      "files": [
+        "app/src/morning/MorningCard.tsx",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/now/cards/NextRow.tsx",
+        "app/src/screens/now/e/NowSummary.tsx",
+        "app/src/screens/talk/e/TalkE.tsx",
+        "app/src/screens/week/e/WeekE.tsx",
+        "app/src/screens/you/e/YouERows.tsx",
+        "app/src/screens/you/r13/shared.ts",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#1E3560",
+      "count": 13,
+      "files": [
+        "app/src/components/review-r13/shared.ts",
+        "app/src/morning/MorningCard.tsx",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/now/e/NowSummary.tsx",
+        "app/src/screens/talk/e/TalkE.tsx",
+        "app/src/screens/week/e/WeekE.tsx",
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#A9B4C6",
+      "count": 11,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/components/review-r13/shared.ts",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/now/e/NowE.tsx",
+        "app/src/screens/you/e/PipColorSheetE.tsx",
+        "app/src/screens/you/e/YouERows.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/TabBar.tsx"
+      ]
+    },
+    {
+      "hex": "#0B1729",
+      "count": 9,
+      "files": [
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/dayclose/r13/KeepDropToggle.tsx",
+        "app/src/screens/focus/r13/shared.ts",
+        "app/src/screens/week/r13/WeekView.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/FullScreen.tsx",
+        "app/src/ui/GlassCard.tsx"
+      ]
+    },
+    {
+      "hex": "#34C759",
+      "count": 9,
+      "files": [
+        "app/src/agents/view.ts",
+        "app/src/screens/onboarding/sheets/kit.tsx",
+        "app/src/screens/onboarding/steps/Step09.tsx",
+        "app/src/screens/onboarding/steps/Step18.tsx",
+        "app/src/screens/voice/VoicePicker.tsx",
+        "app/src/ui/Pip.tsx",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#1F7A4D",
+      "count": 9,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/components/review-r13/shared.ts",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/talk/e/TalkE.tsx",
+        "app/src/screens/you/r13/shared.ts",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#16294A",
+      "count": 8,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/now/cards/NextRow.tsx",
+        "app/src/screens/week/r13/shared.ts",
+        "app/src/theme/colors.ts",
+        "app/src/ui/GlassCard.tsx",
+        "app/src/ui/TabBar.tsx"
+      ]
+    },
+    {
+      "hex": "#4285F4",
+      "count": 8,
+      "files": [
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx",
+        "app/src/screens/onboarding/steps/Step12.tsx",
+        "app/src/screens/settings/content.ts",
+        "app/src/screens/sheets/logic.ts",
+        "app/src/theme/colors.ts",
+        "app/src/ui/GoogleG.tsx",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#0A84FF",
+      "count": 8,
+      "files": [
+        "app/src/agents/ui/ReceiptsScreen.tsx",
+        "app/src/agents/view.ts",
+        "app/src/integrations/DeviceCalendarFlow.tsx",
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx",
+        "app/src/screens/onboarding/sheets/ObSheet.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#4A5568",
+      "count": 8,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/components/review-r13/shared.ts",
+        "app/src/r14/DayParts.tsx",
+        "app/src/r14/NowParts.tsx",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/focus/r13/shared.ts",
+        "app/src/screens/now/e/NowE.tsx"
+      ]
+    },
+    {
+      "hex": "#FF3B30",
+      "count": 7,
+      "files": [
+        "app/src/integrations/AppleCalendarExplainer.tsx",
+        "app/src/integrations/moreRows.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/intro/Intro.tsx",
+        "app/src/screens/onboarding/sheets/sources.tsx",
+        "app/src/screens/onboarding/steps/Step09.tsx",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#FF4D6D",
+      "count": 7,
+      "files": [
+        "app/src/integrations/health/HealthExplainer.tsx",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/r14/SetupSheets.tsx",
+        "app/src/screens/onboarding/sheets/sources.tsx",
+        "app/src/screens/onboarding/steps/Step11.tsx",
+        "app/src/screens/settings/HealthRows.tsx",
+        "app/src/screens/you/SeesSheet.tsx"
+      ]
+    },
+    {
+      "hex": "#E5432D",
+      "count": 6,
+      "files": [
+        "app/src/screens/onboarding/steps/Step12.tsx",
+        "app/src/screens/settings/content.ts",
+        "app/src/screens/sheets/logic.ts",
+        "app/src/theme/colors.ts",
+        "app/src/ui/PaceyCharacter.tsx",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#D93025",
+      "count": 6,
+      "files": [
+        "app/src/theme/colors.ts",
+        "app/src/ui/Settings.tsx",
+        "app/src/whatiknow/WhatIKnowScreen.tsx"
+      ]
+    },
+    {
+      "hex": "#FFC46B",
+      "count": 6,
+      "files": [
+        "app/src/personalize/pip.ts",
+        "app/src/r14/NowParts.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/dayclose/r13/shared.ts",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/week/e/WeekE.tsx"
+      ]
+    },
+    {
+      "hex": "#8A5200",
+      "count": 6,
+      "files": [
+        "app/src/r14/NowParts.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/dayclose/r13/shared.ts",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/now/cards/NowOrb.tsx",
+        "app/src/screens/week/e/WeekE.tsx"
+      ]
+    },
+    {
+      "hex": "#EA4335",
+      "count": 5,
+      "files": [
+        "app/src/integrations/registryWork.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/settings/sheets.tsx",
+        "app/src/screens/you/SeesSheet.tsx",
+        "app/src/ui/GoogleG.tsx"
+      ]
+    },
+    {
+      "hex": "#8E8E93",
+      "count": 5,
+      "files": [
+        "app/src/agents/ui/HistoryScreen.tsx",
+        "app/src/agents/ui/ReceiptsScreen.tsx",
+        "app/src/screens/settings/HealthRows.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#5BE39A",
+      "count": 5,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/talk/e/TalkE.tsx",
+        "app/src/screens/you/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#E2EAF6",
+      "count": 5,
+      "files": [
+        "app/src/r14/SetupCard.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/focus/r13/shared.ts",
+        "app/src/screens/week/e/WeekE.tsx",
+        "app/src/screens/week/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#D5DFEE",
+      "count": 5,
+      "files": [
+        "app/src/r14/DayParts.tsx",
+        "app/src/screens/connections/ConnectionsHub.tsx",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/week/e/BalanceSheetE.tsx"
+      ]
+    },
+    {
+      "hex": "#000000",
+      "count": 5,
+      "files": [
+        "app/src/screens/day/e/MoreHint.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#1B2F52",
+      "count": 4,
+      "files": [
+        "app/src/screens/onboarding/steps/Step09.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/FullScreen.tsx"
+      ]
+    },
+    {
+      "hex": "#FFE9C7",
+      "count": 4,
+      "files": [
+        "app/src/screens/now/Ring.tsx",
+        "app/src/screens/onboarding/steps/Step34.tsx",
+        "app/src/ui/Pip.tsx",
+        "app/src/ui/PipPoses.tsx"
+      ]
+    },
+    {
+      "hex": "#FFD27A",
+      "count": 4,
+      "files": [
+        "app/src/screens/you/YouRing.tsx",
+        "app/src/theme/colors.ts",
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#C6CFDD",
+      "count": 4,
+      "files": [
+        "app/src/screens/now/cards/NowHero.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#F2F2F7",
+      "count": 4,
+      "files": [
+        "app/src/screens/onboarding/sheets/ObSheet.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#202124",
+      "count": 4,
+      "files": [
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx",
+        "app/src/screens/onboarding/sheets/ObSheet.tsx"
+      ]
+    },
+    {
+      "hex": "#13284A",
+      "count": 4,
+      "files": [
+        "app/src/components/review-r13/shared.ts",
+        "app/src/screens/focus/r13/e/shared.ts",
+        "app/src/screens/focus/r13/shared.ts",
+        "app/src/screens/week/e/BalanceSheetE.tsx"
+      ]
+    },
+    {
+      "hex": "#F6F9FF",
+      "count": 4,
+      "files": [
+        "app/src/agents/ui/ConfirmSheet.tsx",
+        "app/src/components/review-r13/e/paletteE.ts",
+        "app/src/screens/day/r13/shared.ts",
+        "app/src/screens/focus/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#FFB52E",
+      "count": 4,
+      "files": [
+        "app/src/ui/reward/Art.tsx",
+        "app/src/ui/reward/Confetti.tsx",
+        "app/src/ui/reward/Particles.tsx"
+      ]
+    },
+    {
+      "hex": "#D9A864",
+      "count": 3,
+      "files": [
+        "app/src/ui/Pip.tsx",
+        "app/src/ui/PipPoses.tsx"
+      ]
+    },
+    {
+      "hex": "#5856D6",
+      "count": 3,
+      "files": [
+        "app/src/agents/view.ts",
+        "app/src/screens/onboarding/intro/Intro.tsx",
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#7C5CFF",
+      "count": 3,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#E9E9EB",
+      "count": 3,
+      "files": [
+        "app/src/agents/ui/Drop.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#9AB8E6",
+      "count": 3,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#DCE6F4",
+      "count": 3,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#0078D4",
+      "count": 3,
+      "files": [
+        "app/src/integrations/moreRows.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/sheets/sources.tsx"
+      ]
+    },
+    {
+      "hex": "#2B2B2B",
+      "count": 3,
+      "files": [
+        "app/src/integrations/moreRows.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/sheets/sources.tsx"
+      ]
+    },
+    {
+      "hex": "#00B0B9",
+      "count": 3,
+      "files": [
+        "app/src/integrations/moreRows.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/sheets/sources.tsx"
+      ]
+    },
+    {
+      "hex": "#007CC3",
+      "count": 3,
+      "files": [
+        "app/src/integrations/moreRows.ts",
+        "app/src/integrations/tasks/hub.ts",
+        "app/src/screens/onboarding/sheets/sources.tsx"
+      ]
+    },
+    {
+      "hex": "#FF2D55",
+      "count": 3,
+      "files": [
+        "app/src/screens/onboarding/e/steps.tsx",
+        "app/src/screens/onboarding/intro/Intro.tsx",
+        "app/src/screens/onboarding/sheets/kit.tsx"
+      ]
+    },
+    {
+      "hex": "#8FB3FF",
+      "count": 2,
+      "files": [
+        "app/src/ui/Pip.tsx",
+        "app/src/ui/PipPoses.tsx"
+      ]
+    },
+    {
+      "hex": "#FF6B35",
+      "count": 2,
+      "files": [
+        "app/src/ui/Pip.tsx",
+        "app/src/ui/PipPoses.tsx"
+      ]
+    },
+    {
+      "hex": "#FFC53D",
+      "count": 2,
+      "files": [
+        "app/src/ui/Pip.tsx"
+      ]
+    },
+    {
+      "hex": "#FF8A3D",
+      "count": 2,
+      "files": [
+        "app/src/ui/Pip.tsx"
+      ]
+    },
+    {
+      "hex": "#FFB84D",
+      "count": 2,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#8592A6",
+      "count": 2,
+      "files": [
+        "app/src/screens/you/r13/shared.ts",
+        "app/src/ui/TabBar.tsx"
+      ]
+    },
+    {
+      "hex": "#0F2342",
+      "count": 2,
+      "files": [
+        "app/src/agents/ui/ConfirmSheet.tsx",
+        "app/src/ui/TabBar.tsx"
+      ]
+    },
+    {
+      "hex": "#13233F",
+      "count": 2,
+      "files": [
+        "app/src/r14/NowParts.tsx",
+        "app/src/screens/now/cards/NowOrb.tsx"
+      ]
+    },
+    {
+      "hex": "#5A6578",
+      "count": 2,
+      "files": [
+        "app/src/coach/CoachOverlay.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#4FB0F5",
+      "count": 2,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#46CE86",
+      "count": 2,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FF7A9E",
+      "count": 2,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#A47CF5",
+      "count": 2,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FFD23F",
+      "count": 2,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#C9D3E0",
+      "count": 2,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#C2410C",
+      "count": 2,
+      "files": [
+        "app/src/screens/now/Wave.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#F4F8FF",
+      "count": 2,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#A84D08",
+      "count": 2,
+      "files": [
+        "app/src/screens/week/e/WeekE.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#6B7A90",
+      "count": 2,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#26252A",
+      "count": 2,
+      "files": [
+        "app/src/agents/ui/Drop.tsx",
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#2C2C2E",
+      "count": 2,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#E5E5EA",
+      "count": 2,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#EEF2F8",
+      "count": 2,
+      "files": [
+        "app/src/screens/connections/ConnectionsHub.tsx",
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#1A73E8",
+      "count": 2,
+      "files": [
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx"
+      ]
+    },
+    {
+      "hex": "#EAF0FA",
+      "count": 2,
+      "files": [
+        "app/src/screens/dayclose/r13/CloseHeader.tsx",
+        "app/src/screens/dayclose/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#7A8699",
+      "count": 2,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#B4BFD0",
+      "count": 2,
+      "files": [
+        "app/src/screens/focus/r13/shared.ts",
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#FFF3C4",
+      "count": 2,
+      "files": [
+        "app/src/ui/reward/Art.tsx",
+        "app/src/ui/reward/Confetti.tsx"
+      ]
+    },
+    {
+      "hex": "#6F8DBD",
+      "count": 2,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#8FA9D4",
+      "count": 2,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#2F6FD6",
+      "count": 2,
+      "files": [
+        "app/src/components/review-r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#5B6B85",
+      "count": 1,
+      "files": [
+        "app/src/ui/Pip.tsx"
+      ]
+    },
+    {
+      "hex": "#162843",
+      "count": 1,
+      "files": [
+        "app/src/ui/GlassCard.tsx"
+      ]
+    },
+    {
+      "hex": "#FBBC05",
+      "count": 1,
+      "files": [
+        "app/src/ui/GoogleG.tsx"
+      ]
+    },
+    {
+      "hex": "#34A853",
+      "count": 1,
+      "files": [
+        "app/src/ui/GoogleG.tsx"
+      ]
+    },
+    {
+      "hex": "#636366",
+      "count": 1,
+      "files": [
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#FF6B5E",
+      "count": 1,
+      "files": [
+        "app/src/ui/Settings.tsx"
+      ]
+    },
+    {
+      "hex": "#4C6FD1",
+      "count": 1,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#8FA8F0",
+      "count": 1,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#4F83E8",
+      "count": 1,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#EF5A78",
+      "count": 1,
+      "files": [
+        "app/src/ui/PaceyCharacter.tsx"
+      ]
+    },
+    {
+      "hex": "#E9EDF3",
+      "count": 1,
+      "files": [
+        "app/src/r14/SetupCard.tsx"
+      ]
+    },
+    {
+      "hex": "#2E8F5E",
+      "count": 1,
+      "files": [
+        "app/src/r14/SetupCard.tsx"
+      ]
+    },
+    {
+      "hex": "#FFB547",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#F28A0F",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#F59410",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#8FD0FF",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#2F93DC",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#3D9FE8",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#C2E6FF",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#8EE6B4",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#2FB270",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#3CC17C",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#C4F5DA",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FFA6BE",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#EB5C85",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#F56A92",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FFD0DD",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#C6A8FF",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#865FDC",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#9569EA",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#E0D0FF",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FFE57A",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#F0B71D",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#F7C42B",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#FFF1B0",
+      "count": 1,
+      "files": [
+        "app/src/personalize/pip.ts"
+      ]
+    },
+    {
+      "hex": "#2BB673",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#1F8A55",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#9AA6B8",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#B45309",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#FFF1DC",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#C9DAF2",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#E3EDFD",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#8A97AB",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#4ADE80",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#2A2416",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#24406B",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#2B3E5E",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#1C3150",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#111114",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#5F5F68",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#E6E6EC",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#DDE2EC",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#E8EBF2",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#7C7C80",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#A1A1AA",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#1C1C1E",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#3A3A40",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#2C2C33",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#232328",
+      "count": 1,
+      "files": [
+        "app/src/theme/colors.ts"
+      ]
+    },
+    {
+      "hex": "#4A154B",
+      "count": 1,
+      "files": [
+        "app/src/integrations/registryWork.ts"
+      ]
+    },
+    {
+      "hex": "#E8860C",
+      "count": 1,
+      "files": [
+        "app/src/screens/now/Ring.tsx"
+      ]
+    },
+    {
+      "hex": "#FF8A80",
+      "count": 1,
+      "files": [
+        "app/src/screens/connections/ConnectionsHub.tsx"
+      ]
+    },
+    {
+      "hex": "#B42318",
+      "count": 1,
+      "files": [
+        "app/src/screens/connections/ConnectionsHub.tsx"
+      ]
+    },
+    {
+      "hex": "#AF52DE",
+      "count": 1,
+      "files": [
+        "app/src/screens/settings/HealthRows.tsx"
+      ]
+    },
+    {
+      "hex": "#DCE4F1",
+      "count": 1,
+      "files": [
+        "app/src/screens/onboarding/Shell.tsx"
+      ]
+    },
+    {
+      "hex": "#5AC8FA",
+      "count": 1,
+      "files": [
+        "app/src/screens/onboarding/steps/Step20.tsx"
+      ]
+    },
+    {
+      "hex": "#5F6368",
+      "count": 1,
+      "files": [
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx"
+      ]
+    },
+    {
+      "hex": "#DADCE0",
+      "count": 1,
+      "files": [
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx"
+      ]
+    },
+    {
+      "hex": "#E8EAED",
+      "count": 1,
+      "files": [
+        "app/src/screens/onboarding/sheets/ConnectSheets.tsx"
+      ]
+    },
+    {
+      "hex": "#F2F6FD",
+      "count": 1,
+      "files": [
+        "app/src/screens/week/e/BalanceSheetE.tsx"
+      ]
+    },
+    {
+      "hex": "#6E8FC7",
+      "count": 1,
+      "files": [
+        "app/src/screens/week/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#9DB6DF",
+      "count": 1,
+      "files": [
+        "app/src/screens/week/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#1B3560",
+      "count": 1,
+      "files": [
+        "app/src/screens/dayclose/r13/CloseHeader.tsx"
+      ]
+    },
+    {
+      "hex": "#E6EEFB",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#3D7BF7",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#5E6B85",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#C9D3E3",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#8C6CF0",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#17A89A",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#F0504A",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#4C5BD4",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#2F8CF0",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#2EAE62",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/YouERows.tsx"
+      ]
+    },
+    {
+      "hex": "#5B6B84",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/e/PipColorSheetE.tsx"
+      ]
+    },
+    {
+      "hex": "#C9D8F2",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/r13/YouRows.tsx"
+      ]
+    },
+    {
+      "hex": "#8E9BB2",
+      "count": 1,
+      "files": [
+        "app/src/screens/you/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#1B3563",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#3A2A12",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#DDE8FF",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#FFEBD1",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#E6EDF8",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/e/shared.ts"
+      ]
+    },
+    {
+      "hex": "#3A5079",
+      "count": 1,
+      "files": [
+        "app/src/screens/focus/r13/e/shared.ts"
+      ]
+    },
+    {
+      "hex": "#7AA2FF",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/e/RowE.tsx"
+      ]
+    },
+    {
+      "hex": "#3D6FD6",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/e/RowE.tsx"
+      ]
+    },
+    {
+      "hex": "#45D39A",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/e/RowE.tsx"
+      ]
+    },
+    {
+      "hex": "#1F9E68",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/e/RowE.tsx"
+      ]
+    },
+    {
+      "hex": "#27406A",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/e/MoreHint.tsx"
+      ]
+    },
+    {
+      "hex": "#E8EFFA",
+      "count": 1,
+      "files": [
+        "app/src/screens/day/r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#E13F2B",
+      "count": 1,
+      "files": [
+        "app/src/integrations/tasks/hub.ts"
+      ]
+    },
+    {
+      "hex": "#FF9500",
+      "count": 1,
+      "files": [
+        "app/src/integrations/tasks/hub.ts"
+      ]
+    },
+    {
+      "hex": "#E44332",
+      "count": 1,
+      "files": [
+        "app/src/integrations/tasks/hub.ts"
+      ]
+    },
+    {
+      "hex": "#191919",
+      "count": 1,
+      "files": [
+        "app/src/integrations/tasks/hub.ts"
+      ]
+    },
+    {
+      "hex": "#111111",
+      "count": 1,
+      "files": [
+        "app/src/integrations/tasks/hub.ts"
+      ]
+    },
+    {
+      "hex": "#FFD3A6",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#E58F40",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#9A4F17",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#5A2A08",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#C5CEDD",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#7C889D",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#38425A",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#FFEDB3",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#C77700",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#6B3E00",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#74829A",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#2F3A50",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#E4F6EA",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#8FCBA5",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#47875F",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#1E4A31",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#E2ECFF",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#7FA5E8",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#3F68B5",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#173A78",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#FFF2C9",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#B85A00",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#5E2D00",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#5B3A00",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/Art.tsx"
+      ]
+    },
+    {
+      "hex": "#2A4168",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#DCE7F7",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#E8F0FF",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#2F4A78",
+      "count": 1,
+      "files": [
+        "app/src/ui/reward/CalmCard.tsx"
+      ]
+    },
+    {
+      "hex": "#F1F6FF",
+      "count": 1,
+      "files": [
+        "app/src/components/review-r13/shared.ts"
+      ]
+    },
+    {
+      "hex": "#0F2038",
+      "count": 1,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts"
+      ]
+    },
+    {
+      "hex": "#1B3159",
+      "count": 1,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts"
+      ]
+    },
+    {
+      "hex": "#EDF2FB",
+      "count": 1,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts"
+      ]
+    },
+    {
+      "hex": "#CBD5E1",
+      "count": 1,
+      "files": [
+        "app/src/components/review-r13/e/paletteE.ts"
+      ]
+    }
+  ]
+}
